@@ -1,0 +1,801 @@
+[
+  {
+    "id": "PLz1Ix46ZbQR2Cv_nHOAz2pBQF3_QKvut-",
+    "title": "TypeScript",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR2Cv_nHOAz2pBQF3_QKvut-",
+    "thumbnail": "https://i.ytimg.com/vi/_-MQJgsIjM0/mqdefault.jpg",
+    "thumbnail_high": "https://i.ytimg.com/vi/_-MQJgsIjM0/hqdefault.jpg",
+    "video_count": 4,
+    "video_count_text": "4",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [
+      {
+        "id": "_-MQJgsIjM0",
+        "title": "يبدو أن Typescript طلعت أفضل (بالذات في الـOOP)",
+        "duration": "26:17",
+        "url": "https://www.youtube.com/watch?v=_-MQJgsIjM0"
+      },
+      {
+        "id": "yByTg2SuhN8",
+        "title": "تقريباً محتاجين نرجع لجافاسكربت",
+        "duration": "46:43",
+        "url": "https://www.youtube.com/watch?v=yByTg2SuhN8"
+      },
+      {
+        "id": "xS3qXP5f7s8",
+        "title": "كفاية عك (بدون منتاج 🎬)",
+        "duration": "50:31",
+        "url": "https://www.youtube.com/watch?v=xS3qXP5f7s8"
+      },
+      {
+        "id": "YnXL40V5YtE",
+        "title": "[Deleted video]",
+        "duration": "0:00",
+        "url": "https://www.youtube.com/watch?v=YnXL40V5YtE"
+      }
+    ],
+    "video_ids": [
+      "_-MQJgsIjM0",
+      "yByTg2SuhN8",
+      "xS3qXP5f7s8",
+      "YnXL40V5YtE"
+    ],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "full"
+  },
+  {
+    "id": "PLz1Ix46ZbQR0EMXp2L508YuihwC8BeAUs",
+    "title": "Learn MySQL in 9 Episodes: The Complete Database Course for Beginners (SQL Masterclass)",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR0EMXp2L508YuihwC8BeAUs",
+    "thumbnail": "https://i.ytimg.com/vi/SlRNFWUS1k8/mqdefault.jpg",
+    "thumbnail_high": "https://i.ytimg.com/vi/SlRNFWUS1k8/hqdefault.jpg",
+    "video_count": 1,
+    "video_count_text": "1",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [
+      {
+        "id": "SlRNFWUS1k8",
+        "title": "MySQL for Beginners: Full Installation, SQL vs NoSQL, and Workbench Setup (Ep 1)",
+        "duration": "33:36",
+        "url": "https://www.youtube.com/watch?v=SlRNFWUS1k8"
+      }
+    ],
+    "video_ids": [
+      "SlRNFWUS1k8"
+    ],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "full"
+  },
+  {
+    "id": "PLz1Ix46ZbQR35vJ37a5MITLp3ZdIVXG1P",
+    "title": "Master Virtual Studio Code",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR35vJ37a5MITLp3ZdIVXG1P",
+    "thumbnail": "https://i.ytimg.com/vi/fssmCJMSjmE/mqdefault.jpg",
+    "thumbnail_high": "https://i.ytimg.com/vi/fssmCJMSjmE/hqdefault.jpg",
+    "video_count": 10,
+    "video_count_text": "10",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [
+      {
+        "id": "fssmCJMSjmE",
+        "title": "🔰 كيف تجد أفضل إضافات VSCode؟ | Discover Useful Extensions Easily",
+        "duration": "6:28",
+        "url": "https://www.youtube.com/watch?v=fssmCJMSjmE"
+      },
+      {
+        "id": "EaWDEKIvAgY",
+        "title": "🔰 أقوى إضافات VSCode المتقدمة لمطوري Frontend | Advanced Extensions for Web Devs",
+        "duration": "11:16",
+        "url": "https://www.youtube.com/watch?v=EaWDEKIvAgY"
+      },
+      {
+        "id": "8FLHFxzdXf0",
+        "title": "🔰 أفضل إضافات VSCode لمطوري Frontend | Boost Your Web Development",
+        "duration": "7:06",
+        "url": "https://www.youtube.com/watch?v=8FLHFxzdXf0"
+      },
+      {
+        "id": "e4k4opl2Fs4",
+        "title": "🔰 كيف تضيف ذكاء اصطناعي ل VSCode؟ | Windsurf (Codeium) Full Setup",
+        "duration": "4:21",
+        "url": "https://www.youtube.com/watch?v=e4k4opl2Fs4"
+      },
+      {
+        "id": "Rwcvc12iNHc",
+        "title": "🔰 أقوى إضافات VSCode لزيادة إنتاجيتك | VSCode Extensions Guide #3",
+        "duration": "6:54",
+        "url": "https://www.youtube.com/watch?v=Rwcvc12iNHc"
+      },
+      {
+        "id": "YweLpm2ILW4",
+        "title": "🔰 أفضل إضافات VSCode للمبرمجين عمومًا | Must-Have Extensions for All Developers",
+        "duration": "7:52",
+        "url": "https://www.youtube.com/watch?v=YweLpm2ILW4"
+      },
+      {
+        "id": "Tp37vD_71Zk",
+        "title": "🔰 أفضل إضافات VSCode للمبتدئين | VSCode Extensions Guide #1",
+        "duration": "7:50",
+        "url": "https://www.youtube.com/watch?v=Tp37vD_71Zk"
+      },
+      {
+        "id": "cUeD5z1abKQ",
+        "title": "🔰 غير شكل VSCode بسهولة | VSCode Built-in Themes Explained for Beginners",
+        "duration": "8:56",
+        "url": "https://www.youtube.com/watch?v=cUeD5z1abKQ"
+      },
+      {
+        "id": "8bTKzzPsJws",
+        "title": "🔰 استكشاف VSCode بالكامل للمبتدئين | Mastering VSCode #2",
+        "duration": "8:20",
+        "url": "https://www.youtube.com/watch?v=8bTKzzPsJws"
+      },
+      {
+        "id": "Mn1gqUTSvKY",
+        "title": "🔰 شرح تثبيت VSCode خطوة بخطوة للمبتدئين | Mastering VSCode #1",
+        "duration": "4:58",
+        "url": "https://www.youtube.com/watch?v=Mn1gqUTSvKY"
+      }
+    ],
+    "video_ids": [
+      "fssmCJMSjmE",
+      "EaWDEKIvAgY",
+      "8FLHFxzdXf0",
+      "e4k4opl2Fs4",
+      "Rwcvc12iNHc",
+      "YweLpm2ILW4",
+      "Tp37vD_71Zk",
+      "cUeD5z1abKQ",
+      "8bTKzzPsJws",
+      "Mn1gqUTSvKY"
+    ],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "full"
+  },
+  {
+    "id": "PLz1Ix46ZbQR3eAX2KXNzKfpTizLLWQVnE",
+    "title": "Programming Using JavaScript",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR3eAX2KXNzKfpTizLLWQVnE",
+    "thumbnail": "https://i.ytimg.com/vi/LupxpZSnFt8/mqdefault.jpg",
+    "thumbnail_high": "https://i.ytimg.com/vi/LupxpZSnFt8/hqdefault.jpg",
+    "video_count": 16,
+    "video_count_text": "16",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [
+      {
+        "id": "LupxpZSnFt8",
+        "title": "Build Your First JavaScript Project: Expense Tracker CLI 🚀",
+        "duration": "32:36",
+        "url": "https://www.youtube.com/watch?v=LupxpZSnFt8"
+      },
+      {
+        "id": "0f_RbqiOOc0",
+        "title": "Practicing Modularity in JavaScript (ESM & CommonJS in Action)",
+        "duration": "17:26",
+        "url": "https://www.youtube.com/watch?v=0f_RbqiOOc0"
+      },
+      {
+        "id": "NzTLqUYZ3Z0",
+        "title": "Objects, Arrays, and Destructuring – The Core Data Structures",
+        "duration": "35:44",
+        "url": "https://www.youtube.com/watch?v=NzTLqUYZ3Z0"
+      },
+      {
+        "id": "MBUsVI_jjug",
+        "title": "Functions Made Simple in JavaScript",
+        "duration": "38:46",
+        "url": "https://www.youtube.com/watch?v=MBUsVI_jjug"
+      },
+      {
+        "id": "vzdgZrjShLs",
+        "title": "Variables in JavaScript Explained (let, const, var",
+        "duration": "24:51",
+        "url": "https://www.youtube.com/watch?v=vzdgZrjShLs"
+      },
+      {
+        "id": "LJtgxPq2yYw",
+        "title": "Loops in JavaScript: for, while, do…while Explained",
+        "duration": "37:48",
+        "url": "https://www.youtube.com/watch?v=LJtgxPq2yYw"
+      },
+      {
+        "id": "t1rM-ic7MZI",
+        "title": "JavaScript Conditions – if, else, else if, switch Made Easy",
+        "duration": "17:02",
+        "url": "https://www.youtube.com/watch?v=t1rM-ic7MZI"
+      },
+      {
+        "id": "CtuRI5lmLCI",
+        "title": "الاسبوع الاول: حل مشاكل تنزيل nodejs و بعض المفاهيم البرمجية 🔴",
+        "duration": "52:19",
+        "url": "https://www.youtube.com/watch?v=CtuRI5lmLCI"
+      },
+      {
+        "id": "972M8oHS1oU",
+        "title": "JavaScript Operators Explained – The Complete Guide (Beginners Friendly)",
+        "duration": "22:38",
+        "url": "https://www.youtube.com/watch?v=972M8oHS1oU"
+      },
+      {
+        "id": "f-nHF1otVsw",
+        "title": "JavaScript Data Types: All Primitives and Non-Primitives Explained",
+        "duration": "16:43",
+        "url": "https://www.youtube.com/watch?v=f-nHF1otVsw"
+      },
+      {
+        "id": "_550dp14pRI",
+        "title": "ESM vs CommonJS: What’s the Difference and Which to Use",
+        "duration": "19:51",
+        "url": "https://www.youtube.com/watch?v=_550dp14pRI"
+      },
+      {
+        "id": "KYr2BZbRWoY",
+        "title": "NPM Basics: Commands and How It Works",
+        "duration": "15:36",
+        "url": "https://www.youtube.com/watch?v=KYr2BZbRWoY"
+      },
+      {
+        "id": "r99aeLU6jcA",
+        "title": "JavaScript Basics: package.json, package-lock.json, and node_modules",
+        "duration": "15:34",
+        "url": "https://www.youtube.com/watch?v=r99aeLU6jcA"
+      },
+      {
+        "id": "ICok4dGSRXI",
+        "title": "JavaScript Basics: Your First Code (\"Hello, World!\")",
+        "duration": "4:13",
+        "url": "https://www.youtube.com/watch?v=ICok4dGSRXI"
+      },
+      {
+        "id": "U0elrHDFTOg",
+        "title": "Install Node.js and npm – جهّز جهازك لتشغيل JavaScript",
+        "duration": "8:51",
+        "url": "https://www.youtube.com/watch?v=U0elrHDFTOg"
+      },
+      {
+        "id": "iRDHXfCGiw4",
+        "title": "How to Finally Understand JavaScript (Course Begins Here)",
+        "duration": "25:56",
+        "url": "https://www.youtube.com/watch?v=iRDHXfCGiw4"
+      }
+    ],
+    "video_ids": [
+      "LupxpZSnFt8",
+      "0f_RbqiOOc0",
+      "NzTLqUYZ3Z0",
+      "MBUsVI_jjug",
+      "vzdgZrjShLs",
+      "LJtgxPq2yYw",
+      "t1rM-ic7MZI",
+      "CtuRI5lmLCI",
+      "972M8oHS1oU",
+      "f-nHF1otVsw",
+      "_550dp14pRI",
+      "KYr2BZbRWoY",
+      "r99aeLU6jcA",
+      "ICok4dGSRXI",
+      "U0elrHDFTOg",
+      "iRDHXfCGiw4"
+    ],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "full"
+  },
+  {
+    "id": "PLz1Ix46ZbQR3_fDEysauhgFBGIa1Q9CLo",
+    "title": "JavaScript Unlocked 🔓 | كل حاجة عن عالم الجافاسكربت",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR3_fDEysauhgFBGIa1Q9CLo",
+    "thumbnail": "https://i.ytimg.com/vi/LupxpZSnFt8/mqdefault.jpg",
+    "thumbnail_high": "https://i.ytimg.com/vi/LupxpZSnFt8/hqdefault.jpg",
+    "video_count": 16,
+    "video_count_text": "16",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [
+      {
+        "id": "LupxpZSnFt8",
+        "title": "Build Your First JavaScript Project: Expense Tracker CLI 🚀",
+        "duration": "32:36",
+        "url": "https://www.youtube.com/watch?v=LupxpZSnFt8"
+      },
+      {
+        "id": "0f_RbqiOOc0",
+        "title": "Practicing Modularity in JavaScript (ESM & CommonJS in Action)",
+        "duration": "17:26",
+        "url": "https://www.youtube.com/watch?v=0f_RbqiOOc0"
+      },
+      {
+        "id": "NzTLqUYZ3Z0",
+        "title": "Objects, Arrays, and Destructuring – The Core Data Structures",
+        "duration": "35:44",
+        "url": "https://www.youtube.com/watch?v=NzTLqUYZ3Z0"
+      },
+      {
+        "id": "MBUsVI_jjug",
+        "title": "Functions Made Simple in JavaScript",
+        "duration": "38:46",
+        "url": "https://www.youtube.com/watch?v=MBUsVI_jjug"
+      },
+      {
+        "id": "vzdgZrjShLs",
+        "title": "Variables in JavaScript Explained (let, const, var",
+        "duration": "24:51",
+        "url": "https://www.youtube.com/watch?v=vzdgZrjShLs"
+      },
+      {
+        "id": "LJtgxPq2yYw",
+        "title": "Loops in JavaScript: for, while, do…while Explained",
+        "duration": "37:48",
+        "url": "https://www.youtube.com/watch?v=LJtgxPq2yYw"
+      },
+      {
+        "id": "t1rM-ic7MZI",
+        "title": "JavaScript Conditions – if, else, else if, switch Made Easy",
+        "duration": "17:02",
+        "url": "https://www.youtube.com/watch?v=t1rM-ic7MZI"
+      },
+      {
+        "id": "CtuRI5lmLCI",
+        "title": "الاسبوع الاول: حل مشاكل تنزيل nodejs و بعض المفاهيم البرمجية 🔴",
+        "duration": "52:19",
+        "url": "https://www.youtube.com/watch?v=CtuRI5lmLCI"
+      },
+      {
+        "id": "972M8oHS1oU",
+        "title": "JavaScript Operators Explained – The Complete Guide (Beginners Friendly)",
+        "duration": "22:38",
+        "url": "https://www.youtube.com/watch?v=972M8oHS1oU"
+      },
+      {
+        "id": "f-nHF1otVsw",
+        "title": "JavaScript Data Types: All Primitives and Non-Primitives Explained",
+        "duration": "16:43",
+        "url": "https://www.youtube.com/watch?v=f-nHF1otVsw"
+      },
+      {
+        "id": "_550dp14pRI",
+        "title": "ESM vs CommonJS: What’s the Difference and Which to Use",
+        "duration": "19:51",
+        "url": "https://www.youtube.com/watch?v=_550dp14pRI"
+      },
+      {
+        "id": "KYr2BZbRWoY",
+        "title": "NPM Basics: Commands and How It Works",
+        "duration": "15:36",
+        "url": "https://www.youtube.com/watch?v=KYr2BZbRWoY"
+      },
+      {
+        "id": "r99aeLU6jcA",
+        "title": "JavaScript Basics: package.json, package-lock.json, and node_modules",
+        "duration": "15:34",
+        "url": "https://www.youtube.com/watch?v=r99aeLU6jcA"
+      },
+      {
+        "id": "ICok4dGSRXI",
+        "title": "JavaScript Basics: Your First Code (\"Hello, World!\")",
+        "duration": "4:13",
+        "url": "https://www.youtube.com/watch?v=ICok4dGSRXI"
+      },
+      {
+        "id": "U0elrHDFTOg",
+        "title": "Install Node.js and npm – جهّز جهازك لتشغيل JavaScript",
+        "duration": "8:51",
+        "url": "https://www.youtube.com/watch?v=U0elrHDFTOg"
+      },
+      {
+        "id": "iRDHXfCGiw4",
+        "title": "How to Finally Understand JavaScript (Course Begins Here)",
+        "duration": "25:56",
+        "url": "https://www.youtube.com/watch?v=iRDHXfCGiw4"
+      }
+    ],
+    "video_ids": [
+      "LupxpZSnFt8",
+      "0f_RbqiOOc0",
+      "NzTLqUYZ3Z0",
+      "MBUsVI_jjug",
+      "vzdgZrjShLs",
+      "LJtgxPq2yYw",
+      "t1rM-ic7MZI",
+      "CtuRI5lmLCI",
+      "972M8oHS1oU",
+      "f-nHF1otVsw",
+      "_550dp14pRI",
+      "KYr2BZbRWoY",
+      "r99aeLU6jcA",
+      "ICok4dGSRXI",
+      "U0elrHDFTOg",
+      "iRDHXfCGiw4"
+    ],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "full"
+  },
+  {
+    "id": "PLz1Ix46ZbQR00PaG856sDTSdARP7MwyUP",
+    "title": "Crash Courses",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR00PaG856sDTSdARP7MwyUP",
+    "thumbnail": "https://i.ytimg.com/vi/khHgGdvKR4o/mqdefault.jpg",
+    "thumbnail_high": "https://i.ytimg.com/vi/khHgGdvKR4o/hqdefault.jpg",
+    "video_count": 1,
+    "video_count_text": "1",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [
+      {
+        "id": "khHgGdvKR4o",
+        "title": "Learn Python in 90 Minutes – Fast, Practical, and Beginner Friendly",
+        "duration": "1:36:30",
+        "url": "https://www.youtube.com/watch?v=khHgGdvKR4o"
+      }
+    ],
+    "video_ids": [
+      "khHgGdvKR4o"
+    ],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "full"
+  },
+  {
+    "id": "PLz1Ix46ZbQR2S3HCjMN7isvFcpBfRTYwI",
+    "title": "Mastering VSCode | إحتراف محرر الاكواد",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR2S3HCjMN7isvFcpBfRTYwI",
+    "thumbnail": "https://i.ytimg.com/vi/fssmCJMSjmE/mqdefault.jpg",
+    "thumbnail_high": "https://i.ytimg.com/vi/fssmCJMSjmE/hqdefault.jpg",
+    "video_count": 10,
+    "video_count_text": "10",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [
+      {
+        "id": "fssmCJMSjmE",
+        "title": "🔰 كيف تجد أفضل إضافات VSCode؟ | Discover Useful Extensions Easily",
+        "duration": "6:28",
+        "url": "https://www.youtube.com/watch?v=fssmCJMSjmE"
+      },
+      {
+        "id": "EaWDEKIvAgY",
+        "title": "🔰 أقوى إضافات VSCode المتقدمة لمطوري Frontend | Advanced Extensions for Web Devs",
+        "duration": "11:16",
+        "url": "https://www.youtube.com/watch?v=EaWDEKIvAgY"
+      },
+      {
+        "id": "8FLHFxzdXf0",
+        "title": "🔰 أفضل إضافات VSCode لمطوري Frontend | Boost Your Web Development",
+        "duration": "7:06",
+        "url": "https://www.youtube.com/watch?v=8FLHFxzdXf0"
+      },
+      {
+        "id": "e4k4opl2Fs4",
+        "title": "🔰 كيف تضيف ذكاء اصطناعي ل VSCode؟ | Windsurf (Codeium) Full Setup",
+        "duration": "4:21",
+        "url": "https://www.youtube.com/watch?v=e4k4opl2Fs4"
+      },
+      {
+        "id": "Rwcvc12iNHc",
+        "title": "🔰 أقوى إضافات VSCode لزيادة إنتاجيتك | VSCode Extensions Guide #3",
+        "duration": "6:54",
+        "url": "https://www.youtube.com/watch?v=Rwcvc12iNHc"
+      },
+      {
+        "id": "YweLpm2ILW4",
+        "title": "🔰 أفضل إضافات VSCode للمبرمجين عمومًا | Must-Have Extensions for All Developers",
+        "duration": "7:52",
+        "url": "https://www.youtube.com/watch?v=YweLpm2ILW4"
+      },
+      {
+        "id": "Tp37vD_71Zk",
+        "title": "🔰 أفضل إضافات VSCode للمبتدئين | VSCode Extensions Guide #1",
+        "duration": "7:50",
+        "url": "https://www.youtube.com/watch?v=Tp37vD_71Zk"
+      },
+      {
+        "id": "cUeD5z1abKQ",
+        "title": "🔰 غير شكل VSCode بسهولة | VSCode Built-in Themes Explained for Beginners",
+        "duration": "8:56",
+        "url": "https://www.youtube.com/watch?v=cUeD5z1abKQ"
+      },
+      {
+        "id": "8bTKzzPsJws",
+        "title": "🔰 استكشاف VSCode بالكامل للمبتدئين | Mastering VSCode #2",
+        "duration": "8:20",
+        "url": "https://www.youtube.com/watch?v=8bTKzzPsJws"
+      },
+      {
+        "id": "Mn1gqUTSvKY",
+        "title": "🔰 شرح تثبيت VSCode خطوة بخطوة للمبتدئين | Mastering VSCode #1",
+        "duration": "4:58",
+        "url": "https://www.youtube.com/watch?v=Mn1gqUTSvKY"
+      }
+    ],
+    "video_ids": [
+      "fssmCJMSjmE",
+      "EaWDEKIvAgY",
+      "8FLHFxzdXf0",
+      "e4k4opl2Fs4",
+      "Rwcvc12iNHc",
+      "YweLpm2ILW4",
+      "Tp37vD_71Zk",
+      "cUeD5z1abKQ",
+      "8bTKzzPsJws",
+      "Mn1gqUTSvKY"
+    ],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "full"
+  },
+  {
+    "id": "PLz1Ix46ZbQR1KWUzbd4u-S4aMgsDLtBwQ",
+    "title": "تقييم المشاريع | Portfolio Reviewer",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR1KWUzbd4u-S4aMgsDLtBwQ",
+    "thumbnail": "https://i.ytimg.com/vi/ohX0m77E0ww/mqdefault.jpg",
+    "thumbnail_high": "https://i.ytimg.com/vi/ohX0m77E0ww/hqdefault.jpg",
+    "video_count": 1,
+    "video_count_text": "1",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [
+      {
+        "id": "ohX0m77E0ww",
+        "title": "هل هذا الموقع جيد؟ | أول مراجعة في سلسلة تقييم المشاريع.",
+        "duration": "28:11",
+        "url": "https://www.youtube.com/watch?v=ohX0m77E0ww"
+      }
+    ],
+    "video_ids": [
+      "ohX0m77E0ww"
+    ],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "full"
+  },
+  {
+    "id": "PLz1Ix46ZbQR2ImOII44AKDuGLzlUoc_4W",
+    "title": "برمجة على الهوا 🎙️ | بث مباشر مع مجتمع MMT",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR2ImOII44AKDuGLzlUoc_4W",
+    "thumbnail": "https://i.ytimg.com/vi/eoTHa3yUOoA/mqdefault.jpg",
+    "thumbnail_high": "https://i.ytimg.com/vi/eoTHa3yUOoA/hqdefault.jpg",
+    "video_count": 4,
+    "video_count_text": "4",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [
+      {
+        "id": "eoTHa3yUOoA",
+        "title": "🔴 برمجة علي الهوا #4 | نجرب لغة Go لأول مرة معًا",
+        "duration": "1:14:51",
+        "url": "https://www.youtube.com/watch?v=eoTHa3yUOoA"
+      },
+      {
+        "id": "Bd1WOS_B3Yk",
+        "title": "🔴 برمجة علي الهوا | تطوير \"Pizza Hub\" لموقع تفاعلي بالكامل (JS + Animations)",
+        "duration": "45:45",
+        "url": "https://www.youtube.com/watch?v=Bd1WOS_B3Yk"
+      },
+      {
+        "id": "eAy0sFrLDAI",
+        "title": "تاني بث | خلونا نتكلم عن الـFront-end شوية | برمجة علي الهوا 🔴",
+        "duration": "53:25",
+        "url": "https://www.youtube.com/watch?v=eAy0sFrLDAI"
+      },
+      {
+        "id": "vD_nNVXB25A",
+        "title": "🔴 أول بث مباشر! برمجة على الهوا | نبدأ سوا من الصفر مع مجتمع MMT",
+        "duration": "1:08:21",
+        "url": "https://www.youtube.com/watch?v=vD_nNVXB25A"
+      }
+    ],
+    "video_ids": [
+      "eoTHa3yUOoA",
+      "Bd1WOS_B3Yk",
+      "eAy0sFrLDAI",
+      "vD_nNVXB25A"
+    ],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "full"
+  },
+  {
+    "id": "PLz1Ix46ZbQR0PNUGyQ5dvuylYIBg-71T3",
+    "title": "مشاريع برمجية | Programming Projects",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR0PNUGyQ5dvuylYIBg-71T3",
+    "thumbnail": "https://i.ytimg.com/vi/GLuF2Zc9Omg/mqdefault.jpg",
+    "thumbnail_high": "https://i.ytimg.com/vi/GLuF2Zc9Omg/hqdefault.jpg",
+    "video_count": 2,
+    "video_count_text": "2",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [
+      {
+        "id": "GLuF2Zc9Omg",
+        "title": "🍕 مشروع موقع بيتزا كامل | Pizza Hub | HTML CSS JavaScript | مشروع واجهات عملي",
+        "duration": "1:30:34",
+        "url": "https://www.youtube.com/watch?v=GLuF2Zc9Omg"
+      },
+      {
+        "id": "A-2afxKS1XU",
+        "title": "🚀 أول مشروع في سلسلة \"مشاريع برمجية\" | نظام تسجيل طلاب بلغة C++",
+        "duration": "39:50",
+        "url": "https://www.youtube.com/watch?v=A-2afxKS1XU"
+      }
+    ],
+    "video_ids": [
+      "GLuF2Zc9Omg",
+      "A-2afxKS1XU"
+    ],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "full"
+  },
+  {
+    "id": "PLz1Ix46ZbQR0JwkZEJ1NErxWdA5P_I_Qr",
+    "title": "البرمجة الكائنية | Object Oriented Programming",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR0JwkZEJ1NErxWdA5P_I_Qr",
+    "thumbnail": "",
+    "thumbnail_high": "",
+    "video_count": 0,
+    "video_count_text": "0",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [],
+    "video_ids": [],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "basic"
+  },
+  {
+    "id": "PLz1Ix46ZbQR28asjaHQ1W2TMSXaqbWnsi",
+    "title": "SMMA",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR28asjaHQ1W2TMSXaqbWnsi",
+    "thumbnail": "",
+    "thumbnail_high": "",
+    "video_count": 0,
+    "video_count_text": "0",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [],
+    "video_ids": [],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "basic"
+  },
+  {
+    "id": "PLz1Ix46ZbQR06Cf_ASjdaJfojLhAgwfh8",
+    "title": "تعلم في دقيقة",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR06Cf_ASjdaJfojLhAgwfh8",
+    "thumbnail": "",
+    "thumbnail_high": "",
+    "video_count": 0,
+    "video_count_text": "0",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [],
+    "video_ids": [],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "basic"
+  },
+  {
+    "id": "PLz1Ix46ZbQR3BQXGH0xaV4X-Kq-i281DJ",
+    "title": "محاضرات دورة البرمجة المجانية",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR3BQXGH0xaV4X-Kq-i281DJ",
+    "thumbnail": "",
+    "thumbnail_high": "",
+    "video_count": 0,
+    "video_count_text": "0",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [],
+    "video_ids": [],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "basic"
+  },
+  {
+    "id": "PLz1Ix46ZbQR0Oxk75XkMQpY3M0On5e2Py",
+    "title": "أساسيات البرمجة | Programming Fundamentals (بلغة ++C)",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR0Oxk75XkMQpY3M0On5e2Py",
+    "thumbnail": "",
+    "thumbnail_high": "",
+    "video_count": 0,
+    "video_count_text": "0",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [],
+    "video_ids": [],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "basic"
+  },
+  {
+    "id": "PLz1Ix46ZbQR3z2nbRzqvlY5tYUOvBomGc",
+    "title": "جهز بيئة العمل للبرمجة",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR3z2nbRzqvlY5tYUOvBomGc",
+    "thumbnail": "",
+    "thumbnail_high": "",
+    "video_count": 0,
+    "video_count_text": "0",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [],
+    "video_ids": [],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "basic"
+  },
+  {
+    "id": "PLz1Ix46ZbQR0ozx7-pspGJzGu5f1D3z24",
+    "title": "تعامل مع نافذة الاوامر | Terminal",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR0ozx7-pspGJzGu5f1D3z24",
+    "thumbnail": "",
+    "thumbnail_high": "",
+    "video_count": 0,
+    "video_count_text": "0",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [],
+    "video_ids": [],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "basic"
+  },
+  {
+    "id": "PLz1Ix46ZbQR1ObtuM5OAh4_lpqUgKt4F5",
+    "title": "علوم الحاسب  | Computer Science",
+    "description": "",
+    "url": "https://www.youtube.com/playlist?list=PLz1Ix46ZbQR1ObtuM5OAh4_lpqUgKt4F5",
+    "thumbnail": "",
+    "thumbnail_high": "",
+    "video_count": 0,
+    "video_count_text": "0",
+    "view_count": 0,
+    "view_count_formatted": "0",
+    "last_updated": "",
+    "videos": [],
+    "video_ids": [],
+    "playlist_author": "",
+    "playlist_uploader_id": "",
+    "extraction_method": "basic"
+  }
+]
