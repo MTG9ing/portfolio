@@ -7,12 +7,12 @@ const Footer = {
         name: 'Mohammed Talaat Ghazy',
         tagline: 'Backend Engineer & Educator',
         location: 'Cairo, Egypt',
-        email: 'hello@mtg.dev',
+        email: 'officialmohammedtalaat@gmail.com',
         socials: {
-            github: 'https://github.com/mtg',
-            linkedin: 'https://linkedin.com/in/mtg',
-            youtube: 'https://youtube.com/@mtg',
-            twitter: 'https://twitter.com/mtg'
+            github: 'https://github.com/mtg9ing',
+            linkedin: 'https://linkedin.com/in/mtg9ing/',
+            youtube: 'https://youtube.com/@MTG9ing',
+            twitter: 'https://www.tiktok.com/@mtg9ing'
         },
         quickLinks: [
             { href: 'index.html#about', label: 'About' },
@@ -54,16 +54,16 @@ const Footer = {
                         <!-- Stats -->
                         <div class="flex gap-8 pt-4">
                             <div>
-                                <div class="text-2xl font-bold text-white">10K+</div>
-                                <div class="text-sm text-gray-500">Students Taught</div>
+                                <div class="text-2xl font-bold text-white">1.3K</div>
+                                <div class="text-sm text-gray-500">Subscribers</div>
                             </div>
                             <div>
-                                <div class="text-2xl font-bold text-white">6+</div>
+                                <div class="text-2xl font-bold text-white">8</div>
                                 <div class="text-sm text-gray-500">Years Coding</div>
                             </div>
                             <div>
-                                <div class="text-2xl font-bold text-white">60+</div>
-                                <div class="text-sm text-gray-500">Team Led</div>
+                                <div class="text-2xl font-bold text-white">65</div>
+                                <div class="text-sm text-gray-500">Volunteers Led</div>
                             </div>
                         </div>
                     </div>
